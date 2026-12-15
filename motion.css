@@ -1,0 +1,48 @@
+@media (prefers-reduced-motion:no-preference){
+  .site-header{animation:motion-drop .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero-copy{animation:motion-in .85s .08s cubic-bezier(.2,.7,.2,1) both}
+  .hero-visual{animation:motion-visual .95s .16s cubic-bezier(.2,.7,.2,1) both}
+  .visual-orbit.orbit-a{animation:orbit-drift 22s linear infinite}
+  .visual-orbit.orbit-b{animation:orbit-drift 32s linear infinite reverse}
+  .planet-one{animation:planet-float 4.8s ease-in-out infinite}
+  .planet-two{animation:planet-float 5.8s -2s ease-in-out infinite}
+  .game-window{animation:window-float 6s ease-in-out infinite}
+  .visual-stamp{animation:stamp-rock 5s ease-in-out infinite}
+  .visual-star,.scene-spark{animation:light-pulse 3s ease-in-out infinite}
+  .scene-player{animation:player-bounce 2.6s ease-in-out infinite}
+  .hero-visual:after{content:'';position:absolute;inset:-100% 60% -100% -70%;background:linear-gradient(90deg,transparent,#ffffff0a,transparent);transform:rotate(24deg);animation:glint 8s 2s ease-in-out infinite;pointer-events:none}
+  .logo-mark{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+  .logo:hover .logo-mark{transform:rotate(70deg) scale(1.06);box-shadow:0 0 22px #dfff7040}
+  .main-nav a,.dashboard-nav a{transition:color .25s,background .25s,transform .25s}
+  .main-nav a:hover,.dashboard-nav a:hover{transform:translateX(-3px)}
+  .button,.login-button,.save-game{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,background .25s,border-color .25s}
+  .button:hover,.login-button:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0004}
+  .button:active,.login-button:active,.save-game:active{transform:translateY(0) scale(.97)}
+  .step-card,.game-card,.discovery-card,.quick-grid>a,.blog-grid>article,.dashboard-overview article{transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .3s}
+  .step-card:hover,.game-card:hover,.discovery-card:hover,.quick-grid>a:hover,.blog-grid>article:hover{transform:translateY(-6px);box-shadow:0 18px 40px #0003}
+  .game-symbol{animation:art-float 6s ease-in-out infinite}
+  .game-card:nth-child(2) .game-symbol{animation-delay:-2s}
+  .game-card:nth-child(3) .game-symbol{animation-delay:-4s}
+  .game-art:after,.discovery-art:after{transition:transform .6s ease}
+  .game-card:hover .game-art:after,.discovery-card:hover .discovery-art:after{transform:scale(1.12)}
+  .dashboard-page:not([hidden]) .dashboard-hero,.dashboard-page:not([hidden]) .games-feature,.dashboard-page:not([hidden]) .project-hero{animation:motion-in .65s .05s both}
+  .dashboard-page:not([hidden]) .dashboard-overview article,.dashboard-page:not([hidden]) .quick-grid>a,.dashboard-page:not([hidden]) .step-card,.dashboard-page:not([hidden]) .discovery-card,.dashboard-page:not([hidden]) .blog-grid>article{animation:motion-in .55s both}
+  .dashboard-page:not([hidden]) .dashboard-overview article:nth-child(2),.dashboard-page:not([hidden]) .quick-grid>a:nth-child(2),.dashboard-page:not([hidden]) .step-card:nth-child(2),.dashboard-page:not([hidden]) .discovery-card:nth-child(2),.dashboard-page:not([hidden]) .blog-grid>article:nth-child(2){animation-delay:.07s}
+  .dashboard-page:not([hidden]) .dashboard-overview article:nth-child(3),.dashboard-page:not([hidden]) .quick-grid>a:nth-child(3),.dashboard-page:not([hidden]) .step-card:nth-child(3),.dashboard-page:not([hidden]) .discovery-card:nth-child(3),.dashboard-page:not([hidden]) .blog-grid>article:nth-child(3){animation-delay:.14s}
+  .dashboard-page:not([hidden]) .step-card:nth-child(4),.dashboard-page:not([hidden]) .discovery-card:nth-child(4){animation-delay:.21s}
+  .dashboard-page:not([hidden]) .step-card:nth-child(5){animation-delay:.28s}
+  dialog[open]{animation:dialog-pop .3s cubic-bezier(.2,.7,.2,1) both}
+  details[open]>p{animation:motion-in .25s ease both}
+  @keyframes motion-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes motion-drop{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes motion-visual{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+  @keyframes orbit-drift{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes planet-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  @keyframes window-float{0%,100%{transform:translate(-50%,-50%) rotate(-5deg)}50%{transform:translate(-50%,-53%) rotate(-3deg)}}
+  @keyframes stamp-rock{0%,100%{transform:rotate(12deg)}50%{transform:rotate(18deg)}}
+  @keyframes light-pulse{0%,100%{opacity:.6;transform:scale(.9)}50%{opacity:1;transform:scale(1.14)}}
+  @keyframes player-bounce{0%,100%{transform:translateY(0)}45%{transform:translateY(-10px)}65%{transform:translateY(0)}}
+  @keyframes glint{0%,65%{transform:translateX(-120%) rotate(24deg)}90%,100%{transform:translateX(350%) rotate(24deg)}}
+  @keyframes dialog-pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

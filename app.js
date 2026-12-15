@@ -68,7 +68,7 @@ function render() {
   document.getElementById('progress-text').textContent = `${persianNumber(percent)}٪`;
   document.getElementById('progress-detail').textContent = `${persianNumber(count)} از ${persianNumber(lessons.length)} مرحله انجام شده`;
   document.getElementById('progress-fill').style.width = `${percent}%`;
-  document.querySelector('.greeting h1').textContent = state.user ? `سلام، ${state.user}!` : 'سلام، بازی‌ساز آینده!';
+  document.querySelector('.greeting h2').textContent = state.user ? `سلام، ${state.user}!` : 'سلام، بازی‌ساز آینده!';
   document.querySelector('.sidebar-bottom strong').textContent = state.user || 'بازی‌ساز تازه‌کار';
   document.querySelector('.avatar').textContent = state.user ? Array.from(state.user)[0] : 'ک';
   document.getElementById('login-button').textContent = state.user ? 'حساب من' : 'ورود / ثبت‌نام';
@@ -107,6 +107,7 @@ document.getElementById('save-project').addEventListener('click', () => {
 });
 document.getElementById('build-button').addEventListener('click', () => openLesson(0));
 document.getElementById('login-button').addEventListener('click', () => {
+  if (state.user) { window.location.href = 'dashboard.html'; return; }
   document.getElementById('user-name').value = state.user;
   document.getElementById('user-email').value = state.email;
   document.getElementById('login-error').textContent = '';
@@ -126,6 +127,7 @@ document.getElementById('login-form').addEventListener('submit', event => {
   if (!saveState()) { state.user = previousUser; state.email = previousEmail; document.getElementById('login-error').textContent = 'ذخیره در این مرورگر ممکن نیست.'; return; }
   render();
   loginDialog.close();
+  window.location.href = 'dashboard.html';
 });
 document.getElementById('logout-button').addEventListener('click', () => {
   const previousUser = state.user;
