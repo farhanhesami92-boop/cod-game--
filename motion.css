@@ -5,7 +5,7 @@
 .main-nav a:hover::after,.main-nav a:focus-visible::after{transform:scaleX(1)}
 .main-nav a[aria-current=page]{background:#343044;color:var(--accent)}
 .workshop-grid:has(>[hidden]){grid-template-columns:1fr}
-.idea-extras{padding-bottom:100px}
+.idea-extras,.project-extras{padding-bottom:100px}
 .idea-illustration{position:relative;height:clamp(220px,34vw,390px);overflow:hidden;border:1px solid #51435f;border-radius:20px;background:#241832}
 .idea-illustration img{width:100%;height:100%;object-fit:cover;display:block}
 .idea-illustration::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#111018b3,transparent 55%);pointer-events:none}

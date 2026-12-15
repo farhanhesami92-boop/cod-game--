@@ -19,6 +19,7 @@ function showLandingPage() {
   document.querySelector('.workshop .section-heading').hidden = page === 'project';
   document.querySelector('.workshop .build-banner').hidden = page !== 'idea';
   document.querySelector('.idea-extras').hidden = page !== 'idea';
+  document.querySelector('.project-extras').hidden = page !== 'project';
   document.querySelectorAll('.main-nav a').forEach(link => {
     if (link.getAttribute('href') === `#${page}`) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
